@@ -22,9 +22,9 @@ Read Halborn's final audit report [here](https://bean.money/11-15-22-pipeline-ha
 
 ## Bug Bounty Program
 
-Pipeline and Depot are both considered in-scope of the Beanstalk Immunefi Bug Bounty Program.
+Pipeline and Depot are both considered in-scope of the Beanstalk Bug Bounty Program on Sherlock.
 
-You can find the program and submit bug reports [here](https://immunefi.com/bounty/beanstalk).
+You can find the program and submit bug reports [here](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69).
 
 ## Contracts
 
